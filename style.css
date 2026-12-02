@@ -607,3 +607,10 @@ body.dark-mode .contact-info {
     }
 
 }
+.career-intro {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #b8c7d9;
+    max-width: 650px;
+    margin-top: 15px;
+}
